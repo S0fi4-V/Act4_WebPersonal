@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+       <title>Web Personal</title>
+       <meta charset="UTF-8">
+        <style>
+            /*  CSS sintaxis*/
+            .imgcon{
+                opacity: 50;
+            }
+            body{
+                background-color: #fff8fd;
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                margin:0;
+                padding:0;
+                line-height: 1.6;
+            }
+            h1,h2,h3,h4{
+                color:#3d3859;
+            }
+            /*Cuadro Encabezado*/
+            header{
+                background-image: url('assets/img/Portada2.jpg');
+                height: 200px;
+                opacity: 30;
+                background-color: #e994e3;
+                background-size:cover;
+                color:#ffd2f4;
+                text-align: center;
+                padding: 50px;
+            }
+            
+            header h1{
+                color: rgb(37, 9, 72);
+            }
+            nav ul{
+                list-style: none;
+                padding:0;
+            }
+            nav ul li{
+                display: inline;
+                margin: 0 10px;
+            }
+            nav ul li a{
+                color:rgb(37, 9, 72);
+                text-decoration: none;
+                font-weight: bold;
+            }
+            nav ul li a:hover{
+                color: #f1ba5c;
+                /*text-decoration: underline;*/
+            }
+            /*Contenido*/
+             main{
+                padding: 20px;
+            }
+            article{
+                
+                background-color: #9a8cd7;
+                padding: 10px;
+                margin-bottom: 10px;
+                border-radius: 5px;
+                box-shadow: 0 0 0px rgba(0,0,0,0.1);
+            
+            }
+            
+            section{
+                /*background-color: #ffd2f4;*/
+                text-align: justify;
+                color:#2c3757;
+                padding: 30px;
+            }
+            hr{
+                height: 2px;
+                width: 100%;
+                background-color: #676ba6;
+                margin-top: 10px;
+                margin-bottom: 1px;
+            }
+             .imagen-centrada{
+                  display: block; /* Necesario para aplicar márgenes a una imagen */
+                 margin-left: auto;
+                 margin-right: auto;
+                 width: 50%;
+                opacity: 50;
+             }
+             .center{
+                text-align: center;
+             }
+            
+            aside{
+                background-color: rgb(235, 222, 208);
+                padding: 10px;
+                margin-bottom: 10px;
+                border-radius: 10px;
+                box-shadow: 0 0 5px rgba(0,0,0,0.1);
+            }
+            aside{
+                background-color: #eedef7;
+                border-left: 4px solid #906ba7;
+            }
+            footer{
+                background-color: #2c3757;
+                text-align: center;
+                color: white;
+                padding: 70px;
+            }
+            .fab{  /*Class*/
+                color:white;
+                font-size: 1.6em;
+                display: inline;
+                margin: 0 10px;
+            }
+            .fab:hover{
+                color:rgb(172, 196, 255);
+            }
+        </style>
+    </head>
+    <body>
+       
+        <!--ENCABEZADO-->
+        <header>
+            <h1>SOFIA'S VERSION</h1>
+            <nav>
+                <ul>
+                    <li><a href="#mi">Inicio</a></li>
+                    <li><a href="#carrera">Carrera</a></li>
+                    <li><a href="#animal">Animal</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+            <main>
+                
+                 <!--1er Seccion-->
+                <section>
+                    <h2 id="mi">Acerca de mi</h2>
+                    <hr>
+                    <p>Mi nombre es Sofía, nací el <b>6 de Agosto del 2002</b> en León, Guanajuato. Soy una persona cariñosa, perseverante, comprometida, tenaz.
+                        En esta página podrás encontar más información sobre mi, mi historia, mis hobbies e información para conocerme un poco más.
+                    </p>
+                    <p>Soy una persona muy hogareña, me encanta salir con mis amigos, ir a fiestas y convivir con mi familia, aunque tambien tengos muchos 
+                        pasatiempos, como:
+                    </p>
+                <ul type="circle">  <!--disc, square, circle, none -->
+                    <li> Ver peliculas </li>
+                    <li> Escuchar música</li>
+                    <li> Bailar</li>
+                    <li> Pasar tiempo con mi novio</li>
+                    <li> Leer</li>
+                </ul>
+                 <section id="contenido">
+            <h3>Mi familia</h3> 
+            <table border="1">
+               <p>En la siguiente tabla encontrarás información acerca de mi familia.</p>
+                <thead> 
+                   <!--encabezado--> 
+                   <tr> <!--row renglon-->
+                        <th>Nombre</th>
+                        <th>Edad</th>
+                        <th>Parentezco</th>
+                   </tr>
+                </thead>
+                <tbody>
+                </tbody>
+                <!--cuerpo-->
+                <tr>
+                    <td>Paola</td>
+                    <td>47</td>
+                    <td>Mamá</td>
+                </tr>
+                <tr>
+                    <td>Roberto</td>
+                    <td>51</td>
+                    <td>Papá</td>
+                </tr>
+                <tr>
+                    <td>Roberto</td>
+                    <td>21</td>
+                    <td>Hermano</td>
+                </tr>
+                <tr>
+                    <td>Leonel</td>
+                    <td>10</td>
+                    <td>Hermano</td>
+                </tr>
+                </tbody>
+            </table>  
+                    <br>
+                    <h2 id="carrera">La Carrera Ideal</h2>
+                    <hr>
+                    <p>Toda la vida me ha gustado aprender cosas nuevas, y a lo largo de mi vida he descubierto que hay muchas cosas
+                    que me apasionan y es por esto que al salir de la preparatoria me era muy dificil escoger una carrera que pudiera estudiar.</p>
+            
+            <section id="contenido">
+                            
+             <table border="1">
+                <thead> 
+                   <!--encabezado--> 
+                   <tr> <!--row renglon-->
+                        <th>Carrera</th>
+                        <th>Edad</th>
+                        <th>Periodo Escolar</th>
+                   </tr>
+                </thead>
+                <tbody>
+                </tbody>
+                <!--cuerpo-->
+                <tr>
+                    <td>Biologia</td>
+                     <td rowspan="2">12</td>
+                     <td rowspan="2">Secundaria</td>
+                </tr>
+                <tr>
+                    <td>Arquitectura</td>
+                </tr>
+                 <tr>
+                    <td>Diseño</td>
+                     <td rowspan="2">15</td>
+                     <td rowspan="2">Preparatoria</td>
+                </tr>
+                <tr>
+                    <td>Psicología</td>
+                </tr>
+                </tbody>
+            </table> 
+        <br>  
+                <p> Al salir de la preparatoria me di cuenta de que mi verdadera pasion siempre ha sido la danza, así que entre a cursos, tome clases, 
+                participe en concursos e incluso baile en televisión. Después de aplicar para una <em>Escuela Profesional de Danza Contemporanea de Mazatlan</em>, 
+                no logre quedar asi que decidi comenzar a trabajar como Community Manager de 2 negocios y fue como descubrí lo mucho que me gustaba diseñar y crear contenido.</p>
+            <br>
+            
+        <h2 id="animal">Mi animal espiritual</h2>
+        <hr>
+                <p>Me identifico con muchos animales, pero uno de mis animales favoritos siempre han sido los gatos. 
+                Hace 3 meses adopte una gata, es traviesa, voluntariosa, y muy cariñosa y considero que  en caracter y personalidad
+                        es identica a mi. Su nombre es Amber que significa "Color ambar" en <i>frances</i>.</p>
+                        
+                        <img class="imagen-centrada" src="assets/img/Amberh.jpg" weight="750" height="650" alt="">         
+            </section>  
+
+             <!--Video-->
+             <h2>Mi escena favorita</h2>
+            <hr>
+            <p>Existen muchas peliculas que me encantan, pero esta pelicula es de mis favoritas por esta escena y sobre todo por la canción
+             que representa esta escena donde la protagonista <i>"Bella"</i> va caminando al altar.
+            </p>
+             <Article>
+             <div class="center">
+              <iframe width="560" height="315" 
+              src="https://www.youtube.com/embed/6r82uWzO2Gk?si=Gm5SycT98qatqNC9&amp;controls=0"
+              title="YouTube video player" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" re
+              ferrerpolicy="strict-origin-when-cross-origin" 
+              allowfullscreen>
+              </iframe>
+              </div>
+             </Article>
+            <br>
+            <!--Dato Curioso-->
+            <aside>
+                    <h3>Dato Curioso</h3>
+                    <p>El día de mi <u>cumpleaños</u>  pues es mi dia favorito del año porque mi mamá y yo cumplimos años el mismo día,
+                      además de que tomo en cuenta ese día como año nuevo y no el 31 de Diciembre.</p>
+            </aside>
+            </main>
+            <!--Pie de pagina-->
+            <footer> 
+                <p id="contacto"> &copy; 2025 Web Info de TI | Contacto: info@utleon.edu.mx</p>
+                  <nav>
+                    <a href="https://www.facebook.com/" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    </a>
+                </nav>
+                <p>Sofía Valeria López Martínez</p>
+                <p>90332@alumnos.utleon.edu.mx</p>
+                <p>LEVN402</p>
+            </footer>
+    </body>
+</html>
